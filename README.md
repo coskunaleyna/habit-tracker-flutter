@@ -1,17 +1,38 @@
-# habit_tracker
+# Habit Tracker App
 
-A new Flutter project.
+A simple habit tracker mobile application built with Flutter.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Add new habits
+- Mark habits as completed
+- Dynamic checkbox list
+- Dialog input system
+- Simple and clean UI
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- StatefulWidget
+- setState
+- ListView
+- CheckboxListTile
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Purpose
+
+This project was created to practice Flutter mobile app development fundamentals including:
+
+- state management
+- dynamic UI updates
+- user interaction
+- dialog systems
+- list rendering
+
+## Screenshots
+
+(Add emulator screenshots here)
+
+## Author
+
+Aleyna Coşkun
